@@ -1,0 +1,154 @@
+/* 1. Контейнер таблицы — обеспечивает «резиновость» и скролл на 360px */
+.table-container {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto; /* Горизонтальный скролл для мобилок */
+  -webkit-overflow-scrolling: touch; /* Плавный скролл в Safari */
+  margin-top: 20px;
+  background: #ffffff;
+  padding-bottom: 10px; /* Отступ под полосой прокрутки */
+}
+
+/* 2. Заголовок страницы */
+.table-container h1 {
+  color: #163E6C;
+  text-transform: uppercase;
+  font-family: 'PT Astra Sans', sans-serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 25px;
+  border-left: 5px solid #D20A11; /* Красный акцент Силант */
+  padding: 5px 0 5px 15px;
+}
+
+/* 3. Сама таблица — растягивается на 1920px, но не сжимается меньше 1000px */
+.machine-table {
+  width: 100%;
+  min-width: 1000px; /* Чтобы колонки не превратились в кашу на узких экранах */
+  border-collapse: collapse;
+  border: 1px solid #163E6C;
+  font-size: 0.9rem;
+  table-layout: auto; /* Автоподбор ширины под контент */
+}
+
+/* 4. Заголовки (Синий фон) */
+.machine-table th {
+  background-color: #163E6C;
+  color: #FFFFFF;
+  padding: 12px 10px;
+  text-align: left;
+  border: 1px solid #ffffff;
+  vertical-align: top;
+  white-space: nowrap; /* Заголовки не переносятся, если есть место */
+}
+
+/* 5. Фильтры в шапке (Бежевые) */
+.header-filter {
+  width: 100%;
+  margin-top: 8px;
+  padding: 6px;
+  border: 1px solid #EBE6D6;
+  border-radius: 2px;
+  background-color: #EBE6D6;
+  color: #163E6C;
+  font-size: 0.8rem;
+  font-family: inherit;
+  cursor: pointer;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.header-filter:focus {
+  border-color: #D20A11;
+  background-color: #ffffff; /* Белеет при фокусе для удобства */
+}
+
+/* 6. Ячейки данных (Бежевый фон) */
+.machine-table td {
+  padding: 12px 10px;
+  border: 1px solid #163E6C;
+  background-color: #EBE6D6;
+  color: #000000;
+  line-height: 1.4;
+}
+
+/* 7. Интерактив: Зебра и Ховер */
+.machine-table tr:nth-child(even) td {
+  background-color: #f2f0e8;
+}
+
+.machine-table tr:hover td {
+  background-color: #dcd7c5;
+  transition: background 0.15s ease-in-out;
+}
+
+/*Кнопка регистрации (основное действие) */
+
+/* 1. Контейнер-обертка для заголовка и кнопки */
+.table-header-actions {
+  display: flex;
+  justify-content: space-between; /* Заголовок влево, кнопка вправо */
+  align-items: center;            /* Выравнивание по вертикали */
+  margin-bottom: 30px;
+  padding-bottom: 15px;
+  border-bottom: 3px solid #EBE6D6; /* Фирменная бежевая линия под всей шапкой */
+  width: 100%;
+}
+
+.btn-create-main {
+  /* Корпоративные цвета */
+  background-color: #163E6C; /* Фирменный синий */
+  color: #EBE6D6;            /* Фирменный бежевый */
+  border: 2px solid #163E6C;
+
+  /* Размеры и шрифты */
+  padding: 12px 25px;
+  font-family: 'PT Astra Sans', sans-serif;
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-transform: uppercase; /* Строгий стиль */
+  letter-spacing: 1px;
+
+  /* Поведение и анимация */
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border-radius: 2px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+
+  /* Адаптивность: не дает тексту переноситься на узких экранах */
+  white-space: nowrap;
+}
+
+/* Эффект при наведении — инверсия и красный акцент */
+.btn-create-main:hover {
+  background-color: #FFFFFF;
+  color: #D20A11;            /* Красный при наведении */
+  border-color: #D20A11;
+  box-shadow: 0 4px 12px rgba(210, 10, 17, 0.2);
+  transform: translateY(-1px);
+}
+
+/* Эффект нажатия */
+.btn-create-main:active {
+  transform: translateY(1px);
+  box-shadow: none;
+}
+
+/* 9. Адаптация кнопки под мобильные (360x640) */
+@media (max-width: 600px) {
+  .btn-create-main {
+    width: 100%;             /* На мобильных кнопка на всю ширину */
+    justify-content: center;
+    font-size: 0.8rem;
+    padding: 10px;
+  }
+
+  .table-header-actions {
+    flex-direction: column;  /* Заголовок и кнопка встают друг под друга */
+    align-items: stretch;
+    gap: 15px;
+  }
+}

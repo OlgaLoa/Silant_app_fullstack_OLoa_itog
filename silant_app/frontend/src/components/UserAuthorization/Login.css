@@ -1,0 +1,70 @@
+/* Центрирование формы на странице */
+.login-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 50vh; /* Уменьшили высоту расположения */
+  font-family: 'PT Astra Sans', sans-serif;
+}
+
+/* Компактный контейнер формы */
+.login-form {
+  background-color: #EBE6D6; /* Фирменный бежевый */
+  padding: 25px 30px; /* Уменьшили внутренние отступы */
+  border-radius: 3px;
+  border: 1px solid #163E6C; /* Линия стала тоньше */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 320px; /* Сузили окно (было 400px) */
+  text-align: center;
+}
+
+.login-form h2 {
+  color: #163E6C;
+  font-size: 1.2rem; /* Уменьшили заголовок */
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+/* Компактные поля ввода */
+.login-form input {
+  width: 100%;
+  padding: 10px 12px; /* Уменьшили высоту полей */
+  margin-bottom: 15px;
+  border: 1px solid #163E6C;
+  border-radius: 2px;
+  font-size: 0.9rem; /* Уменьшили шрифт внутри */
+  box-sizing: border-box;
+}
+
+/* Кнопка входа - стала меньше */
+.login-form button {
+  width: 100%;
+  padding: 10px;
+  background-color: #D20A11;
+  color: white;
+  border: none;
+  border-radius: 2px;
+  font-weight: 700;
+  font-size: 1rem;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: opacity 0.3s ease;
+}
+
+.login-form button:hover {
+  background-color: #b0080e;
+  opacity: 0.9;
+}
+
+/* Компактное сообщение об ошибке */
+.error-msg {
+  color: #D20A11;
+  font-size: 0.85rem;
+  background-color: #ffffff;
+  padding: 8px;
+  border-radius: 2px;
+  margin-bottom: 15px;
+  border: 1px solid #D20A11;
+}

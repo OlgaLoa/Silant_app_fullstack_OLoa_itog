@@ -1,0 +1,141 @@
+/* 1. Контейнер и общая верстка */
+.detail-container {
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+/* Кнопка назад */
+.btn-back {
+    background-color: #EBE6D6; /* Фирменный бежевый */
+    color: #163E6C;
+    border: 1px solid #163E6C;
+    padding: 8px 15px;
+    cursor: pointer;
+    font-weight: 700;
+    margin-bottom: 20px;
+    transition: all 0.3s;
+}
+
+.btn-back:hover {
+    background-color: #163E6C;
+    color: #fff;
+}
+
+/* 2. Карточка компании */
+.info-card {
+    background-color: #ffffff;
+    border: 2px solid #163E6C;
+    border-radius: 4px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Заголовок с красным акцентом */
+.info-card h1 {
+    background-color: #163E6C;
+    color: #ffffff;
+    margin: 0;
+    padding: 15px 20px;
+    font-size: 1.4rem;
+    text-transform: uppercase;
+    border-left: 8px solid #D20A11; /* Красный маркер */
+}
+
+/* 3. Таблица данных компании */
+.detail-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.detail-label {
+    background-color: #f8f9fa;
+    color: #163E6C;
+    font-weight: bold;
+    width: 30%;
+    padding: 15px 20px;
+    border-bottom: 1px solid #EBE6D6;
+    border-right: 2px solid #EBE6D6;
+}
+
+.detail-value {
+    padding: 15px 20px;
+    border-bottom: 1px solid #EBE6D6;
+}
+
+/* 4. История работ */
+.maintenance-history {
+    padding: 20px;
+}
+
+.maintenance-history h3 {
+    color: #163E6C;
+    border-bottom: 2px solid #D20A11;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+.maintenances-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.maintenances-table th {
+    background-color: #163E6C;
+    color: #fff;
+    padding: 12px;
+    text-align: left;
+}
+
+.maintenances-table td {
+    padding: 12px;
+    border-bottom: 1px solid #EBE6D6;
+}
+
+/* Подсветка строк для менеджера */
+.maintenance-row-clickable {
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.maintenance-row-clickable:hover {
+    background-color: #f0f7ff;
+}
+
+/* 5. Адаптивность под 360x640 */
+@media (max-width: 600px) {
+    .detail-table tr {
+        display: flex;
+        flex-direction: column;
+    }
+    .detail-label {
+        width: 100%;
+        border-right: none;
+    }
+    .maintenances-table {
+        display: block;
+        overflow-x: auto; /* Резиновая таблица */
+    }
+}
+/* 1. Стиль для ссылок-справочников в таблице */
+.reference-link {
+    color: #163E6C;            /* Фирменный синий Силант */
+    text-decoration: underline; /* Подчеркивание как у классической ссылки */
+    text-decoration-style: dotted; /* Пунктир делает ссылку более аккуратной */
+    cursor: pointer;           /* КУРСОР "ПАЛЕЦ" — самый важный индикатор кликабельности */
+    font-weight: 600;          /* Чуть жирнее основного текста */
+    transition: all 0.2s ease; /* Плавная анимация смены цвета */
+}
+
+/* 2. Эффект при наведении (Hover) */
+.reference-link:hover {
+    color: #D20A11;            /* Смена на фирменный красный при наведении */
+    text-decoration-style: solid; /* Линия становится сплошной */
+    background-color: rgba(22, 62, 108, 0.05); /* Легкая подсветка фона текста */
+}
+
+/* 3. Эффект "нажатия" */
+.reference-link:active {
+    transform: scale(0.98);    /* Визуальное микровдавливание при клике */
+}

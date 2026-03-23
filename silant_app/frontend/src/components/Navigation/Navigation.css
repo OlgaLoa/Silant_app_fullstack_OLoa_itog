@@ -1,0 +1,45 @@
+/* Контейнер навигации — превращаем в одну линию */
+.tabs-navigation {
+  display: flex;
+  flex-direction: row; /* Строго в ряд */
+  justify-content: center; /* Центрируем всю группу кнопок */
+  align-items: stretch;
+  gap: 0; /* Убираем зазоры между кнопками для эффекта "единой панели" */
+  margin: 20px auto 0 auto;
+  padding: 0;
+  width: 100%;
+  max-width: 1200px; /* Ограничиваем максимальную ширину для красоты */
+}
+
+/* Стили кнопок — адаптируем под одну линию */
+.tabs-navigation button {
+  flex: 1; /* Растягиваем кнопки поровну, чтобы они заполнили всю ширину */
+  white-space: nowrap; /* Запрещаем перенос текста внутри кнопок */
+  padding: 15px 10px;
+  border: 1px solid #163E6C;
+  background-color: #EBE6D6;
+  color: #163E6C;
+  font-weight: 700;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border-radius: 4px 4px 0 0; /* Скругление только сверху */
+}
+
+/* Активная вкладка "прилипает" к контенту */
+.tabs-navigation button.active {
+  background-color: #D20A11;
+  color: #FFFFFF;
+  border-color: #D20A11;
+  border-bottom: none; /* Убираем нижнюю рамку у активной кнопки */
+}
+
+/* Контейнер таблиц — визуально соединяем с кнопками */
+.table-wrapper {
+  margin: 0 auto;
+  max-width: 1200px;
+  border: 2px solid #163E6C;
+  border-top: 2px solid #D20A11; /* Верхняя линия под цвет активной вкладки или синяя */
+  background: #fff;
+  padding: 20px;
+}

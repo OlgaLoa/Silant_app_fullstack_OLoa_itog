@@ -1,0 +1,93 @@
+/* Общие настройки контейнера */
+.table-container {
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 4px;
+  margin: 20px auto;
+  max-width: 1200px;
+  font-family: 'PT Astra Sans', sans-serif;
+}
+
+.table-container h2 {
+  color: #163E6C; /* Фирменный синий */
+  text-transform: uppercase;
+  font-size: 1.5rem;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+/* Стили формы поиска */
+form {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+form input {
+  padding: 12px 20px;
+  border: 2px solid #163E6C;
+  border-radius: 3px;
+  width: 300px;
+  font-size: 1rem;
+  font-family: 'PT Astra Sans', sans-serif;
+  outline: none;
+}
+
+form input:focus {
+  border-color: #D20A11; /* Смена на красный при фокусе */
+}
+
+form button {
+  background-color: #D20A11; /* Фирменный красный */
+  color: #FFFFFF;
+  border: none;
+  padding: 12px 35px;
+  border-radius: 3px;
+  font-weight: 700;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+form button:hover {
+  background-color: #b0080e;
+}
+
+/* Ошибки */
+.error-msg {
+  text-align: center;
+  font-weight: 700;
+  background-color: #ffe6e6;
+  padding: 10px;
+  border-radius: 4px;
+}
+
+/* Стили таблицы комплектации */
+.machine-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  border: 1px solid #163E6C;
+}
+
+.machine-table th {
+  background-color: #163E6C; /* Синие заголовки */
+  color: #FFFFFF;
+  padding: 12px 10px;
+  text-align: left;
+  font-size: 0.85rem;
+  border: 1px solid #ffffff;
+}
+
+.machine-table td {
+  padding: 12px 10px;
+  border: 1px solid #163E6C;
+  color: #163E6C;
+  font-weight: 400;
+  background-color: #EBE6D6; /* Светло-бежевый фон ячеек */
+}
+
+.machine-table tr:nth-child(even) td {
+  background-color: #f2f0e8; /* Чуть темнее для чередования строк */
+}

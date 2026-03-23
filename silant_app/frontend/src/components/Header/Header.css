@@ -1,0 +1,89 @@
+/* Подключаем похожий шрифт, если PT Astra Sans не установлен локально */
+@import url('https://fonts.googleapis.com');
+
+.header {
+  background-color: #EBE6D6; /* Фирменный бежевый */
+  border-bottom: 4px solid #163E6C; /* Толстая синяя линия снизу */
+  padding: 15px 0;
+  width: 100%;
+  font-family: 'PT Astra Sans', 'PT Sans', sans-serif;
+}
+
+.header-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Первый ряд: Лого - Контакты - Кнопка */
+.header-top-row {
+  display: flex;
+  justify-content: space-between; /* Раскидывает элементы по краям */
+  align-items: center;
+  width: 100%;
+}
+
+.logo-img {
+  height: 60px;
+  width: auto;
+}
+
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #163E6C; /* Фирменный синий */
+  font-weight: 700;
+}
+
+.auth-section {
+  display: flex;
+  align-items: center;
+}
+
+.user-status {
+  margin-right: 15px;
+  color: #163E6C;
+  font-weight: 700;
+}
+
+/* Второй ряд: Заголовок на всю ширину */
+.header-bottom-row {
+  width: 100%;
+  text-align: center;
+  border-top: 1px solid rgba(22, 62, 108, 0.1);
+  padding-top: 10px;
+}
+
+.logo-text-title {
+  font-size: 1.8rem;
+  color: #163E6C; /* Фирменный синий */
+  margin: 0;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+/* КНОПКИ: Фирменный красный */
+.login-btn, .logout-btn {
+  background-color: #D20A11; /* Фирменный красный */
+  color: #ffffff;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 3px;
+  cursor: pointer;
+  font-weight: 700;
+  text-transform: uppercase;
+  transition: opacity 0.3s;
+}
+
+.login-btn:hover, .logout-btn:hover {
+  opacity: 0.8;
+}
+
+/* Кнопка выхода в синем цвете для отличия */
+.logout-btn {
+  background-color: #163E6C;
+}

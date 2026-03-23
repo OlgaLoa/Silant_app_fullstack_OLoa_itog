@@ -1,0 +1,153 @@
+/* Глобальные настройки для формы */
+.modal-overlay {
+    font-family: 'PT Astra Sans', sans-serif;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(22, 62, 108, 0.7); /* Синеватое затемнение в тон бренда */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    padding: 20px;
+}
+
+.silant-form {
+    background: #FFFFFF;
+    width: 100%;
+    max-width: 650px;
+    padding: 30px;
+    border-radius: 4px; /* Более строгие углы для корп. стиля */
+    max-height: 90vh;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
+    border: 1px solid #163E6C;
+}
+
+/* Заголовок — Синий текст + Красная линия */
+.form-title {
+    position: sticky;
+    top: -30px;
+    background: white;
+    z-index: 10;
+    margin-bottom: 25px;
+    padding: 10px 0;
+    color: #163E6C; /* Фирменный синий */
+    font-size: 1.5rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    border-bottom: 3px solid #D20A11; /* Фирменный красный */
+}
+
+/* Группировка полей и полная ширина */
+.form-group {
+    margin-bottom: 18px;
+    width: 100%;
+}
+
+.form-group label {
+    display: block;
+    color: #163E6C;
+    font-weight: 700;
+    margin-bottom: 6px;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%; /* На всю ширину */
+    box-sizing: border-box;
+    padding: 12px;
+    border: 2px solid #EBE6D6; /* Бежевая рамка в покое */
+    border-radius: 2px;
+    font-family: 'PT Astra Sans', sans-serif;
+    font-size: 1rem;
+    background-color: #FCFAFA;
+    transition: border-color 0.2s;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: #163E6C; /* Синий при фокусе */
+    background-color: #FFFFFF;
+}
+
+/* Сетка для полей 50/50 */
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    width: 100%;
+
+}
+
+/* Кнопки внизу — Липкие */
+.form-actions {
+    position: sticky;
+    bottom: -30px;
+    background: white;
+    padding: 20px 0 10px 0;
+    margin-top: 10px;
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+    border-top: 1px solid #EBE6D6;
+}
+
+/* Кнопка СОХРАНИТЬ — Красная */
+.btn-save {
+    background-color: #D20A11; /* Фирменный красный */
+    color: #FFFFFF;
+    border: none;
+    padding: 12px 35px;
+    font-family: 'PT Astra Sans', sans-serif;
+    font-weight: 700;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: background 0.3s;
+    border-radius: 2px;
+}
+
+.btn-save:hover {
+    background-color: #163E6C; /* Меняется на синий при наведении */
+}
+
+/* Кнопка ОТМЕНА — Бежевая */
+.btn-cancel {
+    background-color: #EBE6D6; /* Фирменный бежевый */
+    color: #163E6C;
+    border: 1px solid #163E6C;
+    padding: 12px 25px;
+    font-family: 'PT Astra Sans', sans-serif;
+    font-weight: 700;
+    text-transform: uppercase;
+    cursor: pointer;
+    border-radius: 2px;
+}
+
+.btn-cancel:hover {
+    background-color: #FFFFFF;
+}
+
+/* Кастомный скроллбар в корп. цветах */
+.silant-form::-webkit-scrollbar {
+    width: 8px;
+}
+.silant-form::-webkit-scrollbar-track {
+    background: #EBE6D6;
+}
+.silant-form::-webkit-scrollbar-thumb {
+    background: #163E6C;
+    border-radius: 0;
+}
+.form-scrollable-area {
+    max-height: 60vh;
+    overflow-y: auto;
+}

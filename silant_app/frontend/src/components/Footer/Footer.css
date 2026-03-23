@@ -1,0 +1,37 @@
+.footer {
+  background-color: #EBE6D6; /* Фирменный бежевый */
+  border-top: 4px solid #163E6C; /* Синяя линия сверху */
+  padding: 20px 0;
+  width: 100%;
+  margin-top: auto; /* Прижимает футер к низу, если контента мало */
+  font-family: 'PT Astra Sans', sans-serif;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between; /* Распределяет телефон влево, копирайт вправо */
+  align-items: center;
+  color: #163E6C; /* Фирменный синий шрифт */
+  font-weight: 700;
+}
+
+.footer-left {
+  font-size: 1rem;
+}
+
+.footer-right {
+  font-size: 1rem;
+  text-transform: uppercase; /* Делает надпись "Мой Силант" более строгой */
+}
+
+/* Адаптивность для мобильных устройств */
+@media (max-width: 600px) {
+  .footer-container {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+}

@@ -1,0 +1,39 @@
+/* Контейнер уведомления - стал уже и ниже */
+.auth-notice {
+  background-color: #EBE6D6;
+  border: 1px solid #163E6C; /* Линия стала тоньше */
+  border-radius: 3px;
+  padding: 20px; /* Уменьшили внутренние отступы в 2 раза */
+  margin: 15px auto; /* Уменьшили внешние отступы */
+  max-width: 600px; /* Сузили блок */
+  text-align: center;
+  font-family: 'PT Astra Sans', sans-serif;
+}
+
+/* Текст уведомления - стал меньше */
+.auth-alert {
+  color: #163E6C;
+  font-size: 1rem; /* Уменьшили шрифт */
+  font-weight: 700;
+  margin-bottom: 15px; /* Сократили отступ до кнопки */
+  line-height: 1.3;
+}
+
+/* Кнопка-ссылка - стала компактнее */
+.login-link-btn {
+  display: inline-block;
+  background-color: #D20A11;
+  color: #FFFFFF;
+  padding: 8px 20px; /* Уменьшили размер кнопки */
+  font-size: 0.9rem; /* Уменьшили текст на кнопке */
+  text-decoration: none;
+  border-radius: 2px;
+  font-weight: 700;
+  text-transform: uppercase;
+  transition: opacity 0.3s ease;
+}
+
+.login-link-btn:hover {
+  opacity: 0.8;
+  transform: none; /* Убрали лишние эффекты для простоты */
+}
